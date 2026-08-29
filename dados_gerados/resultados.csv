@@ -1,0 +1,163 @@
+Base;Capacidade;Algoritmo;Configuracao;Parametros;Execucao;Iteracoes_ou_Geracoes;Lucro;Peso;Tempo (s);Iteracao_Convergencia;Lucro_Otimo_Conhecido;Gap_para_Otimo (%)
+P01;165;ILS;ILS-A;Iterações: 50, Trocas: 1;1;50;309;165;0.0006;0;309;0.0
+P01;165;ILS;ILS-A;Iterações: 50, Trocas: 1;2;50;309;165;0.0006;0;309;0.0
+P01;165;ILS;ILS-A;Iterações: 50, Trocas: 1;3;50;309;165;0.0006;0;309;0.0
+P01;165;ILS;ILS-B;Iterações: 200, Trocas: 2;1;200;309;165;0.0024;0;309;0.0
+P01;165;ILS;ILS-B;Iterações: 200, Trocas: 2;2;200;309;165;0.0024;0;309;0.0
+P01;165;ILS;ILS-B;Iterações: 200, Trocas: 2;3;200;309;165;0.0025;0;309;0.0
+P01;165;ILS;ILS-C;Iterações: 200, Trocas: 5;1;200;309;165;0.0024;0;309;0.0
+P01;165;ILS;ILS-C;Iterações: 200, Trocas: 5;2;200;309;165;0.0025;0;309;0.0
+P01;165;ILS;ILS-C;Iterações: 200, Trocas: 5;3;200;309;165;0.0022;0;309;0.0
+P01;165;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;1;50;309;165;0.0042;2;309;0.0
+P01;165;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;2;50;309;165;0.0039;0;309;0.0
+P01;165;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;3;50;309;165;0.0039;0;309;0.0
+P01;165;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;1;200;309;165;0.0402;1;309;0.0
+P01;165;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;2;200;309;165;0.0403;9;309;0.0
+P01;165;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;3;200;309;165;0.04;0;309;0.0
+P01;165;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;1;200;309;165;0.0854;0;309;0.0
+P01;165;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;2;200;309;165;0.0848;0;309;0.0
+P01;165;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;3;200;309;165;0.0856;0;309;0.0
+P02;26;ILS;ILS-A;Iterações: 50, Trocas: 1;1;50;51;26;0.0003;1;51;0.0
+P02;26;ILS;ILS-A;Iterações: 50, Trocas: 1;2;50;51;26;0.0003;1;51;0.0
+P02;26;ILS;ILS-A;Iterações: 50, Trocas: 1;3;50;51;26;0.0003;5;51;0.0
+P02;26;ILS;ILS-B;Iterações: 200, Trocas: 2;1;200;51;26;0.001;10;51;0.0
+P02;26;ILS;ILS-B;Iterações: 200, Trocas: 2;2;200;51;26;0.001;5;51;0.0
+P02;26;ILS;ILS-B;Iterações: 200, Trocas: 2;3;200;51;26;0.001;1;51;0.0
+P02;26;ILS;ILS-C;Iterações: 200, Trocas: 5;1;200;47;23;0.001;2;51;7.84
+P02;26;ILS;ILS-C;Iterações: 200, Trocas: 5;2;200;47;23;0.001;2;51;7.84
+P02;26;ILS;ILS-C;Iterações: 200, Trocas: 5;3;200;47;23;0.001;2;51;7.84
+P02;26;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;1;50;51;26;0.0034;0;51;0.0
+P02;26;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;2;50;51;26;0.0035;0;51;0.0
+P02;26;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;3;50;51;26;0.0035;0;51;0.0
+P02;26;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;1;200;51;26;0.0341;0;51;0.0
+P02;26;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;2;200;51;26;0.0331;0;51;0.0
+P02;26;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;3;200;51;26;0.0338;0;51;0.0
+P02;26;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;1;200;51;26;0.0679;0;51;0.0
+P02;26;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;2;200;51;26;0.0693;0;51;0.0
+P02;26;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;3;200;51;26;0.0944;0;51;0.0
+P03;190;ILS;ILS-A;Iterações: 50, Trocas: 1;1;50;150;190;0.0003;6;150;0.0
+P03;190;ILS;ILS-A;Iterações: 50, Trocas: 1;2;50;150;190;0.0003;2;150;0.0
+P03;190;ILS;ILS-A;Iterações: 50, Trocas: 1;3;50;150;190;0.0003;2;150;0.0
+P03;190;ILS;ILS-B;Iterações: 200, Trocas: 2;1;200;150;190;0.0013;10;150;0.0
+P03;190;ILS;ILS-B;Iterações: 200, Trocas: 2;2;200;150;190;0.0013;4;150;0.0
+P03;190;ILS;ILS-B;Iterações: 200, Trocas: 2;3;200;150;190;0.0013;5;150;0.0
+P03;190;ILS;ILS-C;Iterações: 200, Trocas: 5;1;200;146;179;0.0014;0;150;2.67
+P03;190;ILS;ILS-C;Iterações: 200, Trocas: 5;2;200;146;179;0.0014;0;150;2.67
+P03;190;ILS;ILS-C;Iterações: 200, Trocas: 5;3;200;146;179;0.0013;0;150;2.67
+P03;190;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;1;50;150;190;0.0038;0;150;0.0
+P03;190;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;2;50;150;190;0.0035;0;150;0.0
+P03;190;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;3;50;150;190;0.0035;0;150;0.0
+P03;190;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;1;200;150;190;0.0349;0;150;0.0
+P03;190;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;2;200;150;190;0.0347;2;150;0.0
+P03;190;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;3;200;150;190;0.0352;0;150;0.0
+P03;190;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;1;200;150;190;0.0734;0;150;0.0
+P03;190;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;2;200;150;190;0.0725;0;150;0.0
+P03;190;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;3;200;150;190;0.0748;0;150;0.0
+P04;50;ILS;ILS-A;Iterações: 50, Trocas: 1;1;50;102;48;0.0005;0;107;4.67
+P04;50;ILS;ILS-A;Iterações: 50, Trocas: 1;2;50;102;48;0.0004;0;107;4.67
+P04;50;ILS;ILS-A;Iterações: 50, Trocas: 1;3;50;102;48;0.0004;0;107;4.67
+P04;50;ILS;ILS-B;Iterações: 200, Trocas: 2;1;200;105;50;0.0018;24;107;1.87
+P04;50;ILS;ILS-B;Iterações: 200, Trocas: 2;2;200;105;50;0.0019;5;107;1.87
+P04;50;ILS;ILS-B;Iterações: 200, Trocas: 2;3;200;105;50;0.002;3;107;1.87
+P04;50;ILS;ILS-C;Iterações: 200, Trocas: 5;1;200;107;50;0.002;10;107;0.0
+P04;50;ILS;ILS-C;Iterações: 200, Trocas: 5;2;200;107;50;0.0022;2;107;0.0
+P04;50;ILS;ILS-C;Iterações: 200, Trocas: 5;3;200;107;50;0.0021;25;107;0.0
+P04;50;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;1;50;107;50;0.0043;0;107;0.0
+P04;50;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;2;50;107;50;0.0038;0;107;0.0
+P04;50;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;3;50;107;50;0.0037;0;107;0.0
+P04;50;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;1;200;107;50;0.0367;0;107;0.0
+P04;50;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;2;200;107;50;0.0366;0;107;0.0
+P04;50;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;3;200;107;50;0.0364;0;107;0.0
+P04;50;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;1;200;107;50;0.0759;0;107;0.0
+P04;50;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;2;200;107;50;0.0756;0;107;0.0
+P04;50;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;3;200;107;50;0.0762;0;107;0.0
+P05;104;ILS;ILS-A;Iterações: 50, Trocas: 1;1;50;858;97;0.0006;0;900;4.67
+P05;104;ILS;ILS-A;Iterações: 50, Trocas: 1;2;50;858;97;0.0005;0;900;4.67
+P05;104;ILS;ILS-A;Iterações: 50, Trocas: 1;3;50;858;97;0.0005;0;900;4.67
+P05;104;ILS;ILS-B;Iterações: 200, Trocas: 2;1;200;900;104;0.0024;2;900;0.0
+P05;104;ILS;ILS-B;Iterações: 200, Trocas: 2;2;200;900;104;0.0025;4;900;0.0
+P05;104;ILS;ILS-B;Iterações: 200, Trocas: 2;3;200;900;104;0.0025;30;900;0.0
+P05;104;ILS;ILS-C;Iterações: 200, Trocas: 5;1;200;900;104;0.004;7;900;0.0
+P05;104;ILS;ILS-C;Iterações: 200, Trocas: 5;2;200;900;104;0.004;3;900;0.0
+P05;104;ILS;ILS-C;Iterações: 200, Trocas: 5;3;200;900;104;0.0039;8;900;0.0
+P05;104;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;1;50;898;103;0.0041;0;900;0.22
+P05;104;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;2;50;900;104;0.0041;4;900;0.0
+P05;104;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;3;50;898;103;0.004;1;900;0.22
+P05;104;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;1;200;900;104;0.0395;5;900;0.0
+P05;104;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;2;200;900;104;0.0381;37;900;0.0
+P05;104;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;3;200;900;104;0.0385;1;900;0.0
+P05;104;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;1;200;900;104;0.0806;1;900;0.0
+P05;104;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;2;200;900;104;0.084;1;900;0.0
+P05;104;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;3;200;900;104;0.0813;0;900;0.0
+P06;170;ILS;ILS-A;Iterações: 50, Trocas: 1;1;50;1692;166;0.0004;5;1735;2.48
+P06;170;ILS;ILS-A;Iterações: 50, Trocas: 1;2;50;1721;168;0.0004;3;1735;0.81
+P06;170;ILS;ILS-A;Iterações: 50, Trocas: 1;3;50;1692;166;0.0003;4;1735;2.48
+P06;170;ILS;ILS-B;Iterações: 200, Trocas: 2;1;200;1735;169;0.0012;36;1735;0.0
+P06;170;ILS;ILS-B;Iterações: 200, Trocas: 2;2;200;1735;169;0.0013;60;1735;0.0
+P06;170;ILS;ILS-B;Iterações: 200, Trocas: 2;3;200;1735;169;0.0013;59;1735;0.0
+P06;170;ILS;ILS-C;Iterações: 200, Trocas: 5;1;200;1735;169;0.0015;7;1735;0.0
+P06;170;ILS;ILS-C;Iterações: 200, Trocas: 5;2;200;1721;168;0.0016;24;1735;0.81
+P06;170;ILS;ILS-C;Iterações: 200, Trocas: 5;3;200;1735;169;0.0015;33;1735;0.0
+P06;170;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;1;50;1735;169;0.0039;0;1735;0.0
+P06;170;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;2;50;1735;169;0.004;0;1735;0.0
+P06;170;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;3;50;1735;169;0.0039;0;1735;0.0
+P06;170;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;1;200;1735;169;0.0373;2;1735;0.0
+P06;170;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;2;200;1735;169;0.0381;0;1735;0.0
+P06;170;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;3;200;1735;169;0.0385;1;1735;0.0
+P06;170;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;1;200;1735;169;0.0778;0;1735;0.0
+P06;170;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;2;200;1735;169;0.078;0;1735;0.0
+P06;170;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;3;200;1735;169;0.0779;0;1735;0.0
+P07;750;ILS;ILS-A;Iterações: 50, Trocas: 1;1;50;1444;748;0.001;9;1458;0.96
+P07;750;ILS;ILS-A;Iterações: 50, Trocas: 1;2;50;1427;750;0.001;5;1458;2.13
+P07;750;ILS;ILS-A;Iterações: 50, Trocas: 1;3;50;1431;750;0.0009;10;1458;1.85
+P07;750;ILS;ILS-B;Iterações: 200, Trocas: 2;1;200;1451;749;0.0035;44;1458;0.48
+P07;750;ILS;ILS-B;Iterações: 200, Trocas: 2;2;200;1442;750;0.0036;16;1458;1.1
+P07;750;ILS;ILS-B;Iterações: 200, Trocas: 2;3;200;1447;749;0.0037;32;1458;0.75
+P07;750;ILS;ILS-C;Iterações: 200, Trocas: 5;1;200;1452;747;0.0041;137;1458;0.41
+P07;750;ILS;ILS-C;Iterações: 200, Trocas: 5;2;200;1454;749;0.004;71;1458;0.27
+P07;750;ILS;ILS-C;Iterações: 200, Trocas: 5;3;200;1456;750;0.0039;194;1458;0.14
+P07;750;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;1;50;1453;749;0.0049;4;1458;0.34
+P07;750;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;2;50;1450;748;0.0049;1;1458;0.55
+P07;750;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;3;50;1443;744;0.0049;3;1458;1.03
+P07;750;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;1;200;1458;749;0.0502;10;1458;0.0
+P07;750;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;2;200;1454;749;0.0498;1;1458;0.27
+P07;750;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;3;200;1453;748;0.0498;40;1458;0.34
+P07;750;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;1;200;1458;749;0.103;6;1458;0.0
+P07;750;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;2;200;1458;749;0.1037;1;1458;0.0
+P07;750;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;3;200;1458;749;0.1045;7;1458;0.0
+P08;6404180;ILS;ILS-A;Iterações: 50, Trocas: 1;1;50;13355765;6387352;0.0024;21;13549094;1.43
+P08;6404180;ILS;ILS-A;Iterações: 50, Trocas: 1;2;50;12957830;6398200;0.0023;9;13549094;4.36
+P08;6404180;ILS;ILS-A;Iterações: 50, Trocas: 1;3;50;12957830;6398200;0.0023;23;13549094;4.36
+P08;6404180;ILS;ILS-B;Iterações: 200, Trocas: 2;1;200;13420009;6397455;0.0114;128;13549094;0.95
+P08;6404180;ILS;ILS-B;Iterações: 200, Trocas: 2;2;200;13341609;6392320;0.0092;39;13549094;1.53
+P08;6404180;ILS;ILS-B;Iterações: 200, Trocas: 2;3;200;13338640;6389342;0.0097;71;13549094;1.55
+P08;6404180;ILS;ILS-C;Iterações: 200, Trocas: 5;1;200;13474183;6373762;0.01;33;13549094;0.55
+P08;6404180;ILS;ILS-C;Iterações: 200, Trocas: 5;2;200;13431877;6395562;0.0102;140;13549094;0.87
+P08;6404180;ILS;ILS-C;Iterações: 200, Trocas: 5;3;200;13461188;6388056;0.0103;70;13549094;0.65
+P08;6404180;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;1;50;13515028;6394903;0.0061;22;13549094;0.25
+P08;6404180;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;2;50;13497192;6397040;0.0061;1;13549094;0.38
+P08;6404180;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;3;50;13515028;6394903;0.0061;6;13549094;0.25
+P08;6404180;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;1;200;13549094;6402560;0.0631;127;13549094;0.0
+P08;6404180;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;2;200;13549094;6402560;0.0632;16;13549094;0.0
+P08;6404180;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;3;200;13549094;6402560;0.0635;17;13549094;0.0
+P08;6404180;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;1;200;13549094;6402560;0.1315;66;13549094;0.0
+P08;6404180;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;2;200;13549094;6402560;0.132;18;13549094;0.0
+P08;6404180;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;3;200;13549094;6402560;0.1318;19;13549094;0.0
+KNAPPI_1_100_1000_1;995;ILS;ILS-A;Iterações: 50, Trocas: 1;1;50;6213;989;0.021;2;9147;32.08
+KNAPPI_1_100_1000_1;995;ILS;ILS-A;Iterações: 50, Trocas: 1;2;50;7487;985;0.0208;29;9147;18.15
+KNAPPI_1_100_1000_1;995;ILS;ILS-A;Iterações: 50, Trocas: 1;3;50;5090;981;0.0206;25;9147;44.35
+KNAPPI_1_100_1000_1;995;ILS;ILS-B;Iterações: 200, Trocas: 2;1;200;8279;972;0.0662;176;9147;9.49
+KNAPPI_1_100_1000_1;995;ILS;ILS-B;Iterações: 200, Trocas: 2;2;200;8510;955;0.0668;195;9147;6.96
+KNAPPI_1_100_1000_1;995;ILS;ILS-B;Iterações: 200, Trocas: 2;3;200;8510;955;0.0654;64;9147;6.96
+KNAPPI_1_100_1000_1;995;ILS;ILS-C;Iterações: 200, Trocas: 5;1;200;4698;979;0.0558;192;9147;48.64
+KNAPPI_1_100_1000_1;995;ILS;ILS-C;Iterações: 200, Trocas: 5;2;200;3322;990;0.0567;2;9147;63.68
+KNAPPI_1_100_1000_1;995;ILS;ILS-C;Iterações: 200, Trocas: 5;3;200;4513;979;0.0585;160;9147;50.66
+KNAPPI_1_100_1000_1;995;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;1;50;8459;959;0.014;3;9147;7.52
+KNAPPI_1_100_1000_1;995;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;2;50;8940;969;0.0143;8;9147;2.26
+KNAPPI_1_100_1000_1;995;Genético;AG-A;População: 20, Gerações: 50, Mutação: 1%;3;50;8285;958;0.0142;15;9147;9.42
+KNAPPI_1_100_1000_1;995;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;1;200;9147;985;0.1562;143;9147;0.0
+KNAPPI_1_100_1000_1;995;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;2;200;9147;985;0.1563;123;9147;0.0
+KNAPPI_1_100_1000_1;995;Genético;AG-B;População: 50, Gerações: 200, Mutação: 5%;3;200;9147;985;0.1565;20;9147;0.0
+KNAPPI_1_100_1000_1;995;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;1;200;9147;985;0.3332;4;9147;0.0
+KNAPPI_1_100_1000_1;995;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;2;200;9147;985;0.3339;18;9147;0.0
+KNAPPI_1_100_1000_1;995;Genético;AG-C;População: 100, Gerações: 200, Mutação: 10%;3;200;9147;985;0.3324;8;9147;0.0
